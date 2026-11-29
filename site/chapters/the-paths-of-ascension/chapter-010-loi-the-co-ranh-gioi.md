@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 10: Lời Thề Có Ranh Giới
 
-> **Changelog:** Chuyển giấy tờ thành phụ lục tiếp cận kho; làm rõ vai trò thực hành Oathbinding; bỏ câu kết châm ngôn trùng ý để kết bằng hành động chuẩn bị cho buổi kiểm tra Kestrel.
 
 Brannic Holt không bắt đầu buổi học bằng một lời thề.
 
