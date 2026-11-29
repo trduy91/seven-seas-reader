@@ -204,6 +204,19 @@
           "title": "Bài giảng 014 — Rạn cạn, thảm cỏ và dòng cát",
           "file": "./field-notes/sycamore/lecture-014-ran-can-tham-co-va-dong-cat.md",
           "source_lecture_id": "SS-SYC-20261128-001"
+        },
+        {
+          "num": "015",
+          "title": "Bài giảng 015 — Rễ, pyrit và những đường hang",
+          "file": "./field-notes/sycamore/lecture-015-re-pyrit-va-nhung-duong-hang.md",
+          "chapter_number": "015",
+          "source_lecture_id": "SS-SYC-20261129-001",
+          "date": "2026-11-29",
+          "specimen_ids": [
+            "SS-SYC-20261129-001-PL01",
+            "SS-SYC-20261129-001-MN01",
+            "SS-SYC-20261129-001-AN01"
+          ]
         }
       ]
     },
