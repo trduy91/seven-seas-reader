@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 30: Con Đường Sava Chọn
 
-> **Changelog:** Duy trì thương tích Iven và giới hạn Soulbinding; xác nhận hướng chuyên môn chẩn đoán/bảo quản của Sava mà không trao quyền kích hoạt; rút phần kết để giữ hình ảnh con tàu.
 
 Sava không thức tỉnh trong đêm.
 
