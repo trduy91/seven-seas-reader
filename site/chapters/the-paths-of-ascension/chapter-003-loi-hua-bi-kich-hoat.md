@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 3: Lời Hứa Bị Kích Hoạt
 
-> **Changelog:** Làm rõ đà kéo đã đưa Neris qua lan can trước khi dây chùng; không thay đổi nguyên nhân bí ẩn của lực kéo ban đầu.
 
 Tiếng khóa hòm bật ra phía đuôi tàu.
 
