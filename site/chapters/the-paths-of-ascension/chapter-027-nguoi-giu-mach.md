@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 27: Người Giữ Mạch
 
-> **Changelog:** Gom phát hiện tấm bản Kestrel, trách nhiệm quản lý vật chứng và thiết kế sổ lưu trữ thành một arc; bỏ các vòng cải tiến biểu mẫu lặp.
 
 Cảng cho phép mở lớp sàn dưới thiết bị Kestrel vào ngày thứ ba.
 
