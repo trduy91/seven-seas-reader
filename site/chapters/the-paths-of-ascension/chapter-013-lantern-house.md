@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 13: Lantern House
 
-> **Changelog:** Gộp các cảnh kiểm kê và thay đổi quy trình; bỏ điểm kết sớm; chỉnh câu hỏi động cơ của Sava để không hàm ý Neris đã tử vong.
 
 Chiếc chìa khóa Mara đưa cho Sava mở được ba ổ khóa, nhưng không ổ nào nằm ở cánh cửa cô tưởng.
 
