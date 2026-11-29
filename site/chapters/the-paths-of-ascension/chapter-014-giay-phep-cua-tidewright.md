@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 14: Giấy Phép Của Tidewright
 
-> **Changelog:** Làm rõ Sava chưa thể trở lại nhận chuyến salvage độc lập; tránh hàm ý cô từng có giấy phép chính thức chưa được thiết lập trong các chương trước.
 
 Con dấu của Tidewright Guild có hình một chiếc móc kéo đặt ngang trên vòng tròn.
 
