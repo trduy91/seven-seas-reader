@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 12: Năm Con Đường, Năm Cái Giá
 
-> **Changelog:** Hợp nhất nhịp xuống tầng hầm và ghi hồ sơ thành một đoạn kết liên tục; loại câu mở đầu và các nhịp kết lặp quanh lựa chọn Reliccraft/chìa khóa học việc; chỉnh câu về Soulbinding để không hàm ý Neris đã chết.
 
 Bài đánh giá cuối tháng không có bảng xếp hạng.
 
