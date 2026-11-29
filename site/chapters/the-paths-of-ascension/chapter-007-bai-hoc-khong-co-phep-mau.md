@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 7: Bài Học Không Có Phép Màu
 
-> **Changelog:** Loại bỏ đoạn hậu kết lặp; giữ nguyên hình ảnh kết duy nhất ở cuối chương.
 
 Lantern House từng là một trạm đèn hiệu.
 
