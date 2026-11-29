@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 25: Mạng Lưới Trong Xác Tàu
 
-> **Changelog:** Duy trì hậu quả thương tích Iven trong chuyến khảo sát; gom khảo sát Kestrel và phân tích tấm thẻ thành một tuyến phát hiện; giữ giả thuyết ở đúng mức, không kết luận mục đích thiết bị từ câu chữ trên thẻ.
 
 Cảng không cho phép Sava quay lại xác tàu Kestrel ngay sau sự cố Dreadwater.
 
