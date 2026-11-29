@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 17: Một Giáo Lý, Hai Lòng Tin
 
-> **Changelog:** Thay câu kết mang tính châm ngôn bằng hành động lưu giữ hai bản danh sách; để lựa chọn của Yara và rủi ro sắp tới tự tạo sức nặng.
 
 Yara biết có điều gì đó không ổn khi danh sách người tham dự được đặt cạnh danh sách người đồng thuận.
 
