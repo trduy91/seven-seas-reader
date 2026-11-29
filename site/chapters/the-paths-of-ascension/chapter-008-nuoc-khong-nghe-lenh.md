@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 8: Nước Không Nghe Lệnh
 
-> **Changelog:** Gộp phần kết và debrief ngày hôm sau; bỏ nhịp kết quan hệ Sava–Tessa bị lặp; giữ cảnh phản tỉnh và một nguyên tắc phối hợp làm hình ảnh kết duy nhất.
 
 Bể huấn luyện của Lantern House không đủ sâu để một người trưởng thành ngập đầu, nhưng đủ dài để dòng nước có thể tăng tốc trước khi chạm vào vách đá. Nó nằm dưới chân tháp cũ, nơi ánh sáng lọt qua những ô cửa hẹp và vẽ thành những vệt sáng méo trên mặt nước.
 
