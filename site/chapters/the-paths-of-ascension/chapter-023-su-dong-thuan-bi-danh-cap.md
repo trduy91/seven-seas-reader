@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 23: Sự Đồng Thuận Bị Đánh Cắp
 
-> **Changelog:** Giữ một cuộc tiếp cận Dreadwater liên tục; phân biệt điều người tham gia được nói với cấu trúc thật; kết thúc tại thời điểm mạng bắt đầu mất ổn định để Ch.24 tiếp nối trực tiếp.
 
 Maraine tìm đến Lantern House vào lúc gần đóng cửa.
 
