@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 26: Năm Người, Không Một Ý Chí
 
-> **Changelog:** Duy trì giới hạn vận động của Iven; làm rõ Maelin quan sát dấu hiệu căng thẳng bằng hành vi, không dùng Soulbinding để đọc người tham gia; giữ một bài thử phối hợp và một ca cứu hộ thực tế.
 
 Mara đặt năm chiếc ghế quanh một chiếc bàn tròn.
 
