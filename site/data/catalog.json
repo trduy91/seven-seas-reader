@@ -103,7 +103,7 @@
       "id": "sycamore-field-notes",
       "title": "Nhật Ký Thực Địa của Giáo sư Sycamore",
       "subtitle": "BÁCH KHOA TỰ NHIÊN HỌC SHATTERED SEAS",
-      "description": "14 bài giảng chính thức của Giáo sư Ezekiel Sycamore về thực vật, địa chất và động vật Shattered Seas; mỗi bài gồm ba mẫu vật và tranh khoa học hoặc placeholder được ghi rõ.",
+      "description": "16 bài giảng chính thức của Giáo sư Ezekiel Sycamore về thực vật, địa chất và động vật Shattered Seas; mỗi bài gồm ba mẫu vật và tranh khoa học hoặc placeholder được ghi rõ.",
       "status": "ongoing",
       "tags": [
         "tự nhiên học",
@@ -216,6 +216,19 @@
             "SS-SYC-20261129-001-PL01",
             "SS-SYC-20261129-001-MN01",
             "SS-SYC-20261129-001-AN01"
+          ]
+        },
+        {
+          "num": "016",
+          "title": "Bài giảng 016 — Bãi muối và đàn chim lọc nước",
+          "file": "./field-notes/sycamore/lecture-016-bai-muoi-va-dan-chim-loc-nuoc.md",
+          "chapter_number": "016",
+          "source_lecture_id": "SS-SYC-20261129-002",
+          "date": "2026-11-29",
+          "specimen_ids": [
+            "SS-SYC-20261129-002-PL01",
+            "SS-SYC-20261129-002-MN01",
+            "SS-SYC-20261129-002-AN01"
           ]
         }
       ]
