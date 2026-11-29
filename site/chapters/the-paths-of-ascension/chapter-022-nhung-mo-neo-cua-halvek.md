@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 22: Những Mỏ Neo Của Halvek
 
-> **Changelog:** Gom các đầu mối vật chứng, lời kể của Yara và Maraine thành một tuyến điều tra; phân biệt chữ ký tắt, lời khai và kết quả vật liệu; loại các vòng xác minh lặp.
 
 Mảnh kim loại từ Dreadwater không khớp hoàn toàn với bất kỳ bộ phận nào trong bản vẽ Kestrel.
 
