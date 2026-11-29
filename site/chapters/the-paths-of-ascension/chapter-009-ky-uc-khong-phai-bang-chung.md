@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 9: Ký Ức Không Phải Bằng Chứng
 
-> **Changelog:** Đưa bài thực hành và tình huống người cha tìm con vào trước đoạn kết; loại câu tổng kết Soulbinding bị lặp; chỉnh cách nói về người vắng mặt để không gợi kết luận Neris đã tử vong.
 
 Maelin đặt một chiếc thìa bạc lên tấm vải xám.
 
