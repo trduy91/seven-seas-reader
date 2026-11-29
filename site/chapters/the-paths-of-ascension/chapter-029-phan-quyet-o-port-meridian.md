@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 29: Phán Quyết Ở Port Meridian
 
-> **Changelog:** Gom phán quyết và hậu quả thể chế vào một tuyến; làm rõ hồ sơ Cale Venn tiếp tục được xử lý riêng; giữ các đường dây còn mở nhưng loại hậu phán quyết lặp.
 
 Phán quyết không đến trong một ngày.
 
