@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 24: Bão Trước Lời Thề
 
-> **Changelog:** Nối trực tiếp tình trạng bất ổn ở cuối Ch.23; hợp nhất cứu hộ và hậu quả; kiểm đếm đủ mười hai người tham gia, ba người bị thương; thể hiện thương tích lâu dài ở tay/vai Iven mà không làm mất hoàn toàn năng lực Tidecalling.
 
 Cơn bão đến trước khi họ kịp đưa tất cả ra khỏi phòng.
 
