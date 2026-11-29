@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 5: Người Đến Từ Lantern House
 
-> **Changelog:** Đồng bộ số phiên bản metadata; giữ phần giới thiệu năm Con Đường qua đối thoại, thao tác và giới hạn chuyên môn của Maelin.
 
 Người phụ nữ đứng trước cửa phòng trọ của Sava không mang theo hoa.
 
