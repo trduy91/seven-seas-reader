@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 20: Học Viên, Thợ, Tín Đồ
 
-> **Changelog:** Hợp nhất ngày mở cửa và các cuộc trao đổi buổi tối thành một sự kiện liên tục; giữ Deren, Yara và đề xuất lớp học nghề làm các điểm lựa chọn cụ thể.
 
 Lantern House mở cửa đón khách vào ngày thứ bảy đầu tiên của mỗi tháng.
 
