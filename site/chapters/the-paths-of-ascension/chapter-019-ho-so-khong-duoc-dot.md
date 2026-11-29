@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 19: Hồ Sơ Không Được Đốt
 
-> **Changelog:** Đổi tên nhân viên lưu trữ thành Tavin để tránh trùng với thủy thủ Ch.1/15; hợp nhất tìm hồ sơ, phỏng vấn và bảo quản thành một tuyến điều tra; phân biệt điều nhân chứng trực tiếp thấy, nghe và suy đoán.
 
 Kho lưu trữ của cảng có mùi giấy ẩm, dầu máy và muối khô.
 
