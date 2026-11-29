@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 15: Những Người Tự Học Trên Biển
 
-> **Changelog:** Gộp đề nghị hợp tác không độc quyền giữa Morrow và Lantern House thành một cảnh có điều kiện rõ; giữ Sava ở vai trò ghi nhận, chưa chấp thuận thay Lantern House; duy trì Neris ở trạng thái mất tích và một hình ảnh kết duy nhất.
 
 Orren Pike không gửi thư mời.
 
