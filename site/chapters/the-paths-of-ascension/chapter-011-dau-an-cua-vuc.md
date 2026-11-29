@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 11: Dấu Ấn Của Vực
 
-> **Changelog:** Bỏ đoạn kết sớm trước cảnh Lio bị người ngoài tiếp cận; giữ cảnh tôn trọng quyền từ chối và để hành động cuối thay cho câu tổng kết đạo đức.
 
 Lio Serren không muốn ai nhìn vào bàn tay trái của mình.
 
