@@ -416,6 +416,260 @@
           "source_revision": "v0.3"
         }
       ]
+    },
+    {
+      "id": "the-paths-of-ascension",
+      "title": "Những Con Đường Thăng Hoa",
+      "subtitle": "PATHS OF ASCENSION",
+      "description": "Tác phẩm thuộc vũ trụ The Shattered Seas.",
+      "status": "ongoing",
+      "tags": [
+        "fantasy",
+        "adventure",
+        "natural-history"
+      ],
+      "chapters": [
+        {
+          "num": "001",
+          "title": "Quyển I — Chương 01: Bản Hợp Đồng Dưới Nước",
+          "file": "./chapters/the-paths-of-ascension/chapter-001-ban-hop-dong-duoi-nuoc.md",
+          "chapter_number": "001",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "002",
+          "title": "Quyển I — Chương 02: Vật Không Có Trong Sổ",
+          "file": "./chapters/the-paths-of-ascension/chapter-002-vat-khong-co-trong-so.md",
+          "chapter_number": "002",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "003",
+          "title": "Quyển I — Chương 03: Lời Hứa Bị Kích Hoạt",
+          "file": "./chapters/the-paths-of-ascension/chapter-003-loi-hua-bi-kich-hoat.md",
+          "chapter_number": "003",
+          "reader_revision": "1.0",
+          "source_revision": "0.3"
+        },
+        {
+          "num": "004",
+          "title": "Quyển I — Chương 04: Người Còn Lại",
+          "file": "./chapters/the-paths-of-ascension/chapter-004-nguoi-con-lai.md",
+          "chapter_number": "004",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "005",
+          "title": "Quyển I — Chương 05: Người Đến Từ Lantern House",
+          "file": "./chapters/the-paths-of-ascension/chapter-005-nguoi-den-tu-lantern-house.md",
+          "chapter_number": "005",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "006",
+          "title": "Quyển I — Chương 06: Giá Của Một Lời Khai",
+          "file": "./chapters/the-paths-of-ascension/chapter-006-gia-cua-mot-loi-khai.md",
+          "chapter_number": "006",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "007",
+          "title": "Quyển I — Chương 07: Bài Học Không Có Phép Màu",
+          "file": "./chapters/the-paths-of-ascension/chapter-007-bai-hoc-khong-co-phep-mau.md",
+          "chapter_number": "007",
+          "reader_revision": "1.0",
+          "source_revision": "0.3"
+        },
+        {
+          "num": "008",
+          "title": "Quyển I — Chương 08: Nước Không Nghe Lệnh",
+          "file": "./chapters/the-paths-of-ascension/chapter-008-nuoc-khong-nghe-lenh.md",
+          "chapter_number": "008",
+          "reader_revision": "1.0",
+          "source_revision": "0.5"
+        },
+        {
+          "num": "009",
+          "title": "Quyển I — Chương 09: Ký Ức Không Phải Bằng Chứng",
+          "file": "./chapters/the-paths-of-ascension/chapter-009-ky-uc-khong-phai-bang-chung.md",
+          "chapter_number": "009",
+          "reader_revision": "1.0",
+          "source_revision": "0.6"
+        },
+        {
+          "num": "010",
+          "title": "Quyển I — Chương 10: Lời Thề Có Ranh Giới",
+          "file": "./chapters/the-paths-of-ascension/chapter-010-loi-the-co-ranh-gioi.md",
+          "chapter_number": "010",
+          "reader_revision": "1.0",
+          "source_revision": "0.5"
+        },
+        {
+          "num": "011",
+          "title": "Quyển I — Chương 11: Dấu Ấn Của Vực",
+          "file": "./chapters/the-paths-of-ascension/chapter-011-dau-an-cua-vuc.md",
+          "chapter_number": "011",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "012",
+          "title": "Quyển I — Chương 12: Năm Con Đường, Năm Cái Giá",
+          "file": "./chapters/the-paths-of-ascension/chapter-012-nam-con-duong-nam-cai-gia.md",
+          "chapter_number": "012",
+          "reader_revision": "1.0",
+          "source_revision": "0.5"
+        },
+        {
+          "num": "013",
+          "title": "Quyển I — Chương 13: Lantern House",
+          "file": "./chapters/the-paths-of-ascension/chapter-013-lantern-house.md",
+          "chapter_number": "013",
+          "reader_revision": "1.0",
+          "source_revision": "0.5"
+        },
+        {
+          "num": "014",
+          "title": "Quyển I — Chương 14: Giấy Phép Của Tidewright",
+          "file": "./chapters/the-paths-of-ascension/chapter-014-giay-phep-cua-tidewright.md",
+          "chapter_number": "014",
+          "reader_revision": "1.0",
+          "source_revision": "0.3"
+        },
+        {
+          "num": "015",
+          "title": "Quyển I — Chương 15: Những Người Tự Học Trên Biển",
+          "file": "./chapters/the-paths-of-ascension/chapter-015-nhung-nguoi-tu-hoc-tren-bien.md",
+          "chapter_number": "015",
+          "reader_revision": "1.0",
+          "source_revision": "0.7"
+        },
+        {
+          "num": "016",
+          "title": "Quyển I — Chương 16: Lời Cầu Trên Boong",
+          "file": "./chapters/the-paths-of-ascension/chapter-016-loi-cau-tren-boong.md",
+          "chapter_number": "016",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "017",
+          "title": "Quyển I — Chương 17: Một Giáo Lý, Hai Lòng Tin",
+          "file": "./chapters/the-paths-of-ascension/chapter-017-mot-giao-ly-hai-long-tin.md",
+          "chapter_number": "017",
+          "reader_revision": "1.0",
+          "source_revision": "0.3"
+        },
+        {
+          "num": "018",
+          "title": "Quyển I — Chương 18: Quyền Đối Với Một Di Vật",
+          "file": "./chapters/the-paths-of-ascension/chapter-018-quyen-doi-voi-mot-di-vat.md",
+          "chapter_number": "018",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "019",
+          "title": "Quyển I — Chương 19: Hồ Sơ Không Được Đốt",
+          "file": "./chapters/the-paths-of-ascension/chapter-019-ho-so-khong-duoc-dot.md",
+          "chapter_number": "019",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "020",
+          "title": "Quyển I — Chương 20: Học Viên, Thợ, Tín Đồ",
+          "file": "./chapters/the-paths-of-ascension/chapter-020-hoc-vien-tho-tin-do.md",
+          "chapter_number": "020",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "021",
+          "title": "Quyển I — Chương 21: Hải Trình Dreadwater",
+          "file": "./chapters/the-paths-of-ascension/chapter-021-hai-trinh-dreadwater.md",
+          "chapter_number": "021",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "022",
+          "title": "Quyển I — Chương 22: Những Mỏ Neo Của Halvek",
+          "file": "./chapters/the-paths-of-ascension/chapter-022-nhung-mo-neo-cua-halvek.md",
+          "chapter_number": "022",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "023",
+          "title": "Quyển I — Chương 23: Sự Đồng Thuận Bị Đánh Cắp",
+          "file": "./chapters/the-paths-of-ascension/chapter-023-su-dong-thuan-bi-danh-cap.md",
+          "chapter_number": "023",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "024",
+          "title": "Quyển I — Chương 24: Bão Trước Lời Thề",
+          "file": "./chapters/the-paths-of-ascension/chapter-024-bao-truoc-loi-the.md",
+          "chapter_number": "024",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "025",
+          "title": "Quyển I — Chương 25: Mạng Lưới Trong Xác Tàu",
+          "file": "./chapters/the-paths-of-ascension/chapter-025-mang-luoi-trong-xac-tau.md",
+          "chapter_number": "025",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "026",
+          "title": "Quyển I — Chương 26: Năm Người, Không Một Ý Chí",
+          "file": "./chapters/the-paths-of-ascension/chapter-026-nam-nguoi-khong-mot-y-chi.md",
+          "chapter_number": "026",
+          "reader_revision": "1.0",
+          "source_revision": "0.5"
+        },
+        {
+          "num": "027",
+          "title": "Quyển I — Chương 27: Người Giữ Mạch",
+          "file": "./chapters/the-paths-of-ascension/chapter-027-nguoi-giu-mach.md",
+          "chapter_number": "027",
+          "reader_revision": "1.0",
+          "source_revision": "0.2"
+        },
+        {
+          "num": "028",
+          "title": "Quyển I — Chương 28: Cái Giá Của Sự Từ Chối",
+          "file": "./chapters/the-paths-of-ascension/chapter-028-cai-gia-cua-su-tu-choi.md",
+          "chapter_number": "028",
+          "reader_revision": "1.0",
+          "source_revision": "0.4"
+        },
+        {
+          "num": "029",
+          "title": "Quyển I — Chương 29: Phán Quyết Ở Port Meridian",
+          "file": "./chapters/the-paths-of-ascension/chapter-029-phan-quyet-o-port-meridian.md",
+          "chapter_number": "029",
+          "reader_revision": "1.0",
+          "source_revision": "0.3"
+        },
+        {
+          "num": "030",
+          "title": "Quyển I — Chương 30: Con Đường Sava Chọn",
+          "file": "./chapters/the-paths-of-ascension/chapter-030-con-duong-sava-chon.md",
+          "chapter_number": "030",
+          "reader_revision": "1.0",
+          "source_revision": "0.7"
+        }
+      ]
     }
   ]
 }
