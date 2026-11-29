@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 16: Lời Cầu Trên Boong
 
-> **Changelog:** Hợp nhất các lớp hậu lễ tưởng niệm; làm rõ thư mời đến từ Quiet Choir, còn Yara tham dự riêng với tư cách người giữ nghi thức của nhánh Covenant; duy trì Neris ở trạng thái mất tích.
 
 Lời mời của Quiet Choir đến vào một buổi sáng có mưa bụi.
 
