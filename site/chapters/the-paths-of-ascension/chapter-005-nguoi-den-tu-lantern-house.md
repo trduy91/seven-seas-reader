@@ -1,8 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 5: Người Đến Từ Lantern House
 
-> **Biên tập:** Sửa continuity tri thức Sava trên nền bản Reader v0.4; thuật ngữ năm Con Đường được giới thiệu trong cuộc gặp này.
-
 Người phụ nữ đứng trước cửa phòng trọ của Sava không mang theo hoa.
 
 Sava nhận ra chiếc phù hiệu đồng trên ve áo bà trước: một ngọn đèn nhỏ nằm giữa hai đường cong như sóng. Người phụ nữ tự giới thiệu là Maelin Dorr, đến từ Lantern House. Người đàn ông đi cùng bà tên Iven Marr, mang túi dụng cụ vải và cuốn sổ bìa da đã sờn.
