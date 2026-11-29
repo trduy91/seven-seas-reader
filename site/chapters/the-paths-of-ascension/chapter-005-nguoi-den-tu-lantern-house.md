@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 5: Người Đến Từ Lantern House
 
-
 Người phụ nữ đứng trước cửa phòng trọ của Sava không mang theo hoa.
 
 Sava nhận ra chiếc phù hiệu đồng trên ve áo bà trước: một ngọn đèn nhỏ nằm giữa hai đường cong như sóng. Người phụ nữ tự giới thiệu là Maelin Dorr, đến từ Lantern House. Người đàn ông đi cùng bà tên Iven Marr, mang túi dụng cụ vải và cuốn sổ bìa da đã sờn.
@@ -24,45 +23,50 @@ Maelin không đưa tay về phía cuốn sổ trên bàn. Bà chờ Sava tự m
 
 “Đúng. Tôi không thấy mặt nước đổi khác. Chỉ có dây căng và thân tàu rung.”
 
-“Tôi thực hành Tidecalling,” Iven nói. “Tôi đọc và tác động trong giới hạn lên nước, dòng chảy, sương và áp lực đã tồn tại. Không tạo ra nước, cũng không điều khiển biển theo ý muốn.”
+“Tôi thực hành Tidecalling,” Iven nói. “Con đường này cho phép người thực hành đọc và tác động có giới hạn lên nước, dòng chảy, sương và áp lực đã tồn tại. Không tạo ra nước, không điều khiển biển theo ý muốn. Tôi có thể nghiên cứu hướng lực truyền qua dòng, nhưng không thể hứa kéo ngược một con tàu.”
 
-“Ông có thể kéo ngược một con tàu?”
+“Ông có thể cứu Neris không?”
 
-“Không. Có lúc tôi chỉ đủ sức làm lệch một dòng nhỏ trong vài nhịp. Cứu hộ vẫn cần dây, người trên boong và một kế hoạch rút lui.”
+Iven đặt bút xuống. “Tôi không biết. Tôi không có mặt ở đó. Nếu có mặt, tôi cũng không thể hứa mình làm được.”
 
-Sava nhìn Maelin. “Còn Soulbinding?”
+Sava không thích câu trả lời. Nhưng ít nhất ông không biến điều chưa biết thành lời hứa.
 
-Maelin đặt chiếc vòng đồng xuống bàn, nhưng không đẩy nó về phía cô. “Tôi nhận biết được một số dấu vết cảm xúc, ký ức và ý chí còn bám trên người hoặc vật. Dấu vết không phải bản ghi đầy đủ. Nó có thể thiếu, méo, hoặc lẫn với cảm xúc của người quan sát.”
+Maelin lấy ra một chiếc vòng đồng cũ, đặt trên lòng bàn tay mình. “Tôi thực hành Soulbinding. Tôi có thể nhận biết một số dấu vết liên quan đến ký ức, cảm xúc và ý chí còn bám trên người, vật hoặc địa điểm. Dấu vết không phải bản ghi đầy đủ. Nó có thể thiếu, méo hoặc bị trộn với cảm xúc của người quan sát.”
 
 “Bà có thể tìm thấy Neris trong chiếc khăn này?”
 
-“Không thể từ một mảnh vải mà biết cô ấy đang ở đâu. Và tôi sẽ không thử khi cô chưa đồng ý.”
+“Không thể từ một mảnh vải mà xác định cô ấy đang ở đâu. Và tôi sẽ không thử khi cô chưa đồng ý.”
 
 “Tôi không muốn ai chạm vào nó.”
 
 “Vậy chúng ta không chạm.”
 
-Iven đặt mảnh kim loại nhỏ lên bàn. “Cô đã đập vỡ chốt này?”
+Iven đặt lên bàn một mảnh kim loại nhỏ, hình dạng giống chân kẹp bị gãy. “Đây là phần chúng tôi được phép xem tại kho cảng. Có dấu hiệu của Reliccraft: cấu trúc và vật liệu được thiết kế để vận hành một hiệu ứng. Người thực hành nghiên cứu, chẩn đoán, bảo quản, sửa chữa và vận hành di vật. Họ không thể biến bất kỳ món đồ nào thành vật quyền năng chỉ bằng cách cầm nó.”
 
-Sava gật đầu.
+Sava nhìn mảnh kim loại. “Tôi đã đập vỡ chốt.”
 
-“Đây là một bộ phận cơ học được chế tạo để tham gia vào một cấu trúc lớn hơn. Reliccraft bắt đầu bằng việc hiểu vật liệu, mối nối và cách một thứ có thể hỏng. Biết cách đọc nó không có nghĩa là được phép kích hoạt.”
+“Cô đã tác động vào một bộ phận cơ học. Việc đó có thể làm giảm lực truyền, cũng có thể khiến phần khác quá tải. Chúng tôi cần kiểm tra toàn bộ cấu trúc mới kết luận.”
 
-“Còn Deepmark?” Sava hỏi.
+“Vậy tôi đã cứu ai?”
 
-Maelin đáp: “Đó là biến đổi gắn với việc tiếp xúc The Deep hoặc Abyss. Không ai có thể đăng ký để nhận nó như chọn một lớp học. Người mang dấu có trải nghiệm và hậu quả riêng; họ không phải vật mẫu để người khác tùy tiện kiểm tra.”
+Iven không trả lời ngay. “Cô đã cố ngăn nguy hiểm bằng những gì mình biết. Đó là điều chúng ta có thể ghi nhận. Không thể dùng kết quả chưa rõ để phán quyết toàn bộ quyết định ấy.”
 
-“Còn Oathbinding?”
+“Ngoài những cách thực hành bà vừa nói, còn có những trường hợp khác không?” Sava hỏi. “Những người thay đổi sau khi tiếp xúc với thứ gì đó dưới biển? Hoặc những lời hứa có thể gây ra hậu quả thật sự?”
 
-“Brannic hiểu phần ấy hơn tôi,” Maelin nói. “Ông ấy sẽ giải thích về điều khoản và quyền rời đi. Nhưng đừng nhầm mọi lời hứa với một ràng buộc siêu nhiên.”
+Maelin gật đầu. “Có. Một trong năm Con Đường được gọi là Deepmark. Nó liên quan đến những biến đổi gắn với tiếp xúc với The Deep hoặc Abyss. Không có quy trình an toàn để ai đó đăng ký nhận dấu ấn. Người mang dấu có trải nghiệm và hậu quả khác nhau; họ cần được hỗ trợ, có quyền từ chối bị nghiên cứu. Không thể gom mọi trường hợp thành một căn bệnh duy nhất.”
 
-Sava nhìn lại cuốn sổ. “Vậy năm Con Đường có làm người ta mạnh hơn không?”
+“Còn lời hứa?”
 
-Iven nhấc mảnh kim loại lên, xoay nó dưới ánh sáng. “Có người nhận biết rất tốt nhưng không điều khiển được. Có người làm được một thao tác mà không biết lúc nào phải dừng. Tiến bộ không chỉ là tạo ra hiệu ứng lớn hơn.”
+“Con Đường Oathbinding nghiên cứu các cấu trúc cam kết có điều kiện,” Maelin đáp. “Một ràng buộc phải có chủ thể, phạm vi, điều kiện và cách kết thúc. Nó không phải quyền sở hữu người khác. Không phải mọi lời hứa hay hợp đồng đều trở thành Oathbinding.”
+
+Sava nhìn lại sổ, lần lượt ghi những cái tên vừa nghe: Tidecalling, Soulbinding, Reliccraft, Deepmark và Oathbinding. “Năm Con Đường. Người ta chọn một cái rồi trở nên mạnh hơn?”
+
+“Không có thước đo chung,” Iven nói. “Có người nhận biết tốt nhưng điều khiển kém. Có người làm được một thao tác nhưng không biết khi nào phải dừng. Tiến bộ không đồng nghĩa với việc tạo ra hiệu ứng lớn hơn.”
 
 “Vậy tại sao gọi là tu luyện?”
 
-“Vì người thực hành phải rèn hiểu biết và kỷ luật trong thời gian dài,” Maelin nói. “Không phải leo qua một dãy bậc sức mạnh.”
+“Vì người thực hành phải rèn luyện hiểu biết và kỷ luật trong thời gian dài,” Maelin nói. “Không phải chỉ leo qua những bậc sức mạnh.”
+
 Sava khép sổ. “Tôi không có Tide Essence.”
 
 “Cô không cần nó để học cách kiểm tra di vật ở mức nghề nghiệp cơ bản,” Iven đáp. “Và cô không cần trở thành người thực hành siêu phàm để tiếp tục sống.”
