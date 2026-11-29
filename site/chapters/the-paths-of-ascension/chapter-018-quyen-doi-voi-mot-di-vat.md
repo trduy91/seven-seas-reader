@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 18: Quyền Đối Với Một Di Vật
 
-> **Changelog:** Loại bỏ các điểm kết tạm lặp; sắp xếp tuyến quyền dữ liệu, bản đồ và phiếu xuất kho thành một chuỗi điều tra; đổi tiêu đề để phản ánh đúng xung đột về quyền tiếp cận, sử dụng và kiểm soát di vật, không chỉ quyền tác giả.
 
 Ba tổ chức cùng muốn xem một chiếc hộp đã bị khóa.
 
