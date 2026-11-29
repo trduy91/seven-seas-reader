@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 21: Hải Trình Dreadwater
 
-> **Changelog:** Đưa quy tắc an toàn và kiểm tra trang bị về đúng thời điểm trước chuyến đi; giữ một cuộc phục kích và một tuyến rút lui; loại các đoạn hậu sự kiện lặp.
 
 Orren Pike không gửi thư mời.
 
