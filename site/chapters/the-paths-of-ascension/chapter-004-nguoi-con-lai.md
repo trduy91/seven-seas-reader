@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 4: Người Còn Lại
 
-> **Changelog:** Loại bỏ phần tái hiện cảnh cứu hộ/cập cảng; làm rõ Cale tưởng thiết bị sẽ chọn người trực tiếp chạm vào nó, nhưng không biết vì sao Neris bị chọn; giữ các hậu quả tiếp diễn.
 
 Sáng hôm sau, Sava đến phòng y tế tạm của cảng để bổ sung lời khai. Cale Venn đã tỉnh; vai ông ta được cố định, mặt vẫn còn vết bầm.
 
