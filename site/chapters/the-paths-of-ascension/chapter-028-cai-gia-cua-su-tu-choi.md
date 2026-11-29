@@ -1,7 +1,6 @@
 # Những Con Đường Thăng Hoa
 ## Chương 28: Cái Giá Của Sự Từ Chối
 
-> **Changelog:** Tập trung vào phiên điều trần Halvek, lựa chọn không nhận quyền tài trợ kèm kiểm soát và hậu quả cảm xúc của Neris; loại các hậu kết phụ trùng chủ đề.
 
 Halvek không bị đưa vào ngục.
 
