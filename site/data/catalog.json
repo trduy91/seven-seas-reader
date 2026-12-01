@@ -440,6 +440,14 @@
           "chapter_number": "029",
           "reader_revision": "1.1",
           "source_revision": "v0.3"
+        },
+        {
+          "num": "030",
+          "title": "Quyển II — Chương 6: Ba Điểm Cùng Một Buổi",
+          "file": "./chapters/sycamore-field-chronicles/chapter-030-ba-diem-cung-mot-buoi.md",
+          "chapter_number": "030",
+          "reader_revision": "1.0",
+          "source_revision": "v0.4"
         }
       ]
     },

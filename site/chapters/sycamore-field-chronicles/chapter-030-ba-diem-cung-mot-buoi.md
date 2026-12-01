@@ -1,0 +1,52 @@
+# Nhật Ký Thực Địa Biển Vỡ — Quyển II: Những Rạn San Hô Bị Đánh Cắp
+## Chương 6: Ba Điểm Cùng Một Buổi
+
+Buổi sáng sau mưa, Verdant Crown còn mùi lá ướt và gỗ phơi chưa khô. Những người ở bến đã bắt đầu công việc trước khi nắng lên hẳn: một người vá quai giỏ, hai đứa trẻ chuyền nhau bó dây, một thuyền nhỏ chở cá đi qua cửa lạch mà không cần gọi người mở đường. Naro nhìn vạch nước cũ trên cọc, rồi nhìn dòng đang rút. Ông không đo bằng thước; ông biết đoạn bậc nào sẽ lộ trước, nơi xuồng có thể dừng mà không chắn lối, và khi nào nước dưới rễ còn đủ để quay mũi.
+
+Toma muốn trở lại ba điểm lấy mẫu hôm trước. Trận mưa đã qua, nhưng cậu chưa biết dòng chảy có trở về trạng thái thường thấy hay không. Cậu chọn đi cùng Naro trước khi ra rạn, không phải để lấy thêm nhiều lọ, mà để xem những vị trí cũ trong điều kiện khác. Sera mang bản đồ và tờ giấy có vạch đen; Robin kiểm tra dây neo cùng mái chèo. Toma xếp bình rỗng vào giỏ thấp, giữ chúng khỏi va nhau khi xuồng lướt qua rễ.
+
+Lessa đang ở bậc lạch, đặt giỏ xuống phần bãi đã lộ. Bà dùng một chiếc que ngắn gạt lớp lá rời, nhìn miệng hang rồi chuyển sang chỗ khác. Khi tìm thấy con cua lớn ở mép bùn, bà đưa nó vào giỏ; con nhỏ bên cạnh được thả lại. Một con mang trứng, lộ ra dưới mép đá, cũng được đặt xuống. Bà không đào sâu dưới rễ và không bẻ phần rễ đang giữ mép hang. Toma đứng ở khoảng đất khô, quan sát cách bà chọn nơi, cách bà kiểm tra trước khi lấy và cách bà bỏ qua những con cần để lại.
+
+“Bãi này chỉ lấy ở mép,” Lessa nói, vừa buộc lại quai giỏ. “Dưới rễ thì để. Nếu đào, nước sẽ làm sụp phần đất đang giữ hang. Con nhỏ chưa đáng lấy. Có lúc cả bãi nghỉ, nhà nào cũng biết.”
+
+Toma hỏi bà làm sao biết lúc bãi nên nghỉ. Lessa chỉ vệt nước cũ trên thân rễ, rồi nói những người lớn trong nhà dạy trẻ đi cùng khi triều rút, xem dấu trên bùn, nhìn hang nào mới mở và hang nào đã bị lấp. Mỗi lạch khác nhau; một cách lấy ở bãi cát không thể đem sang nơi rễ dày. Bà không nói đó là một phép đo. Đó là việc họ làm để còn có giỏ cua vào mùa sau. Toma không xin bà đào thử hay lấy một con làm mẫu. Cậu nhìn những dấu bà chỉ, rồi tự lùi khỏi phần bãi mềm.
+
+Lessa đặt giỏ lên tấm gỗ, tách phần bùn rơi ra khỏi những con đã lấy. Bà không giữ mọi thứ trong một chỗ; phần nhỏ được trả về bãi trước khi giỏ chuyển lên bậc. Toma hỏi liệu có lúc người ta lấy nhiều hơn vì bán được giá. Bà đáp có người từng thử, nhưng bãi gần nhà họ đã ít hang hơn sau những lần đào quá sâu. Những nhà sống cạnh lạch không thể chỉ đổi chỗ như người mua ở cảng. Họ phải để phần bờ còn lại tiếp tục giữ đất và nước. Bà không cần cậu ghi một quy tắc mới; việc phân loại trong giỏ và cách tránh rễ đã thể hiện điều ấy.
+
+Một chiếc giỏ đầy vừa đủ được đưa lên bậc. Lessa rửa tay trong nước chảy, không quăng bùn trở lại vùng hang. Bà cất que, kéo giỏ qua phần gỗ khô và nhắc Naro rằng đoạn lạch nhỏ phía sau đang rút nhanh. Naro đổi hướng xuồng của họ khỏi lối ấy. Toma nhận ra lời chỉ dẫn không cần biến thành một cảnh nguy hiểm; người sống ở đây biết nơi họ làm việc và biết lúc nào dừng.
+
+Họ trở lại ba điểm lấy nước. Toma đặt bình cạnh tấm giấy có vạch đen, lấy cùng lượng nước ở mỗi nơi và dùng một khoảng đếm chậm giống nhau trước khi so sánh. Ở vùng rễ dày, đường đen còn nhìn rõ sau khi hạt lơ lửng lắng xuống. Ở bờ trống, phần nước phía trên vẫn che đường nhiều hơn. Mẫu cửa sông nằm giữa hai mức ấy. Cậu giữ các bình trên cùng tấm ván, tránh ánh sáng thay đổi quá nhiều, rồi mới đặt chúng vào túi riêng. So sánh hôm nay có điều kiện gần nhau hơn; nó không xác định loại hạt, cũng không cho biết chúng đến từ đâu.
+
+Naro đứng ở cọc cũ, chỉ vệt bùn cao hơn mặt nước hiện tại. Ông nói đó là dấu nước của trận mưa, không phải dấu triều thường ngày. Toma nhìn hai vệt cách nhau trên thân cọc, rồi hỏi ông thường dùng vệt nào để quyết định đưa xuồng vào lạch. Naro chỉ vệt thấp, nơi dây cũ đã cọ thành một đường mờ. Cậu không lấy nó làm số đo độ cao; cậu dùng nó để hiểu vì sao ông chọn giờ này. Từ bến đến điểm lấy mẫu, thời gian đi cũng khác khi nước rút, nên cậu giữ tuyến khảo sát ngắn và không thêm một điểm mới.
+
+Naro đưa xuồng ra ngoài lạch. Khi đi qua đoạn rễ thấp, ông giảm chèo, để dòng tự đưa mũi xuồng qua khoảng rộng. Toma không cần hỏi lại lối đi; cậu giữ giỏ mẫu sát sàn và đợi xuồng ổn định. Ở cửa sông, một dải nước đục vẫn kéo ra ngoài, nhưng mép dải đã mỏng hơn so với lúc mưa. Cậu nhìn nó vài nhịp rồi thôi. Không có mốc nào cho phép cậu đo chiều dài, và một màu nước không thể thay thế phép phân tích.
+
+Ở bến cá, một người đang sửa lưới đặt chiếc thúng sang bên để nhường chỗ cho xuồng của họ. Lessa mang giỏ qua mái che, dừng lại đổi một phần cua với người bán rau và nhận lại bó dây mới. Không ai hỏi Toma về các vết rạn; họ hỏi chuyến đi có thuận nước không, rồi quay lại việc của mình. Cậu nhận ra bến không chỉ là nơi đặt mẫu hoặc lấy thông tin. Đó là đường đi, chỗ làm và nơi trao đổi của người sống ở đây. Nếu họ muốn quay lại khảo sát, phải giữ lối đi không bị cản và báo trước khi cần dùng bậc lạch.
+
+Robin chọn vị trí neo ngoài cửa rạn, nơi sóng vỡ không đẩy xuồng vào rạn. Sera ở trên xuồng, ghi thời gian và vị trí theo mỏm đá vôi; Naro giữ dây, còn Toma xuống vùng nông với đĩa trắng. Cậu không đi sâu hơn mốc đá có thể nhìn rõ. Những điểm khảo sát cũ nằm gần nhau nhưng không nối thành một tuyến liền, nên cậu quay lại từng điểm riêng.
+
+Ở khoảng rạn đầu tiên, rãnh hẹp vẫn chạy ngang nền phẳng. Mép sáng ở phía ngoài có phần bị cát phủ, còn vài nhánh gãy nằm gần vị trí cũ. Toma giữ thước ở khoảng cách đã dùng trong lần trước, không áp nó lên phần san hô còn bám. Cậu nhìn từ góc thấp, rồi đổi sang góc cao để kiểm tra đường rãnh. Bóng của một nhánh làm phần tiếp nối biến mất; cậu không cố đưa tay hoặc sào vào khe. Bản vẽ cũ và hiện tại cho thấy hình dạng gần giống nhau ở phần nhìn được, nhưng không đủ để xác nhận mọi chi tiết đã giữ nguyên.
+
+Robin kéo dây phao nhẹ khi sóng đổi. Toma dừng, chờ mặt nước ổn định rồi quay về mốc. Cậu không cố kéo dài buổi khảo sát chỉ để có thêm một lần nhìn. Khi lên xuồng, cậu rửa đĩa ở vùng nước ngoài, tránh mang hạt bám sang điểm tiếp theo.
+
+Điểm thứ hai có mảnh vụn rải về phía dòng. Toma tìm lại góc nhìn cũ, nhưng sóng dội từ một mỏm đá làm nền cát sáng lên rồi tối đi. Một mảnh nằm xa hơn đường phác trước; cậu không biết nó đã dịch chuyển hay lần trước bị khuất. Cậu vẽ vị trí hiện tại bên cạnh, giữ cả hai nét và ghi rằng góc quan sát khác. Không có mảnh nào được thu, vì cậu không cần lấy thêm vật liệu để chứng minh một khác biệt có thể do tầm nhìn.
+
+Giữa điểm thứ hai và thứ ba, một cụm rạn còn nguyên nằm ngoài đường khảo sát. Cá nhỏ trú dưới nhánh, rồi tản ra khi bóng xuồng lướt qua. Toma chỉ nhìn từ mép, không vòng vào để đếm. Cậu đã thấy vùng nền sáng ở điểm thứ ba, nhưng cụm rạn nguyên vẹn này cho cậu một mốc khác: không phải mọi bề mặt gần khoảng trống đều có cùng trạng thái. Cậu không cần đưa thêm ký hiệu vào bản đồ chỉ để nhấn mạnh sự khác nhau; hình vẽ cũ đã đủ cho tuyến quay lại.
+
+Ở điểm thứ ba, dải nền sáng vẫn kéo dài dưới gờ đá. Lớp bám mỏng xuất hiện ở vài chỗ ngoài mép, nhưng phần khuất không thể đối chiếu. Toma nhìn một con cá nhỏ lẩn vào khe, rồi đợi nó đi khỏi trước khi đặt đĩa trắng xuống. Đĩa biến khỏi tầm nhìn ở độ sâu khác với điểm đầu; ánh sáng và sóng không giống nhau. Cậu ghi lại điều kiện, không dùng con số ấy để so sánh trực tiếp với lần khảo sát trước.
+
+Naro giữ xuồng ngoài cửa rạn. Một đợt sóng lớn hơn dội qua mỏm, làm dây phao căng. Robin nhắc Toma trở lên. Cậu nhìn lại mốc đá, thu đĩa và quay về. Họ không lặn sâu, không chạm vào nhánh sống, không lấy mẫu san hô. Những điều chưa nhìn thấy được giữ nguyên là phần chưa khảo sát.
+
+Trên xuồng, Sera đối chiếu ba hình vẽ với bản đồ. Cô chỉ xác nhận các vị trí họ đã quay lại và phần nào Toma trực tiếp quan sát. Cô không nối đường từ bờ trống tới rạn. Toma đặt các tờ cạnh nhau: rãnh, mảnh vụn, dải nền sáng. Mỗi điểm có hình dạng và điều kiện riêng. Cậu nhận ra bản đồ dễ khiến người đọc tưởng các dấu gần nhau thuộc một sự việc, nhất là khi đặt cạnh những ghi chú về mưa và bến phụ. Cậu để khoảng cách giữa các ký hiệu, không dùng đường liền.
+
+Khi xuồng về bến, Lessa đã thu giỏ và đang rửa bùn ở bậc gỗ. Bà hỏi họ có nhìn thấy vùng rạn khác nhau không. Toma nói có: một nơi rãnh còn rõ, một nơi mảnh vụn, một dải sáng bị gờ đá che. Bà gật đầu, rồi nói nước ở cửa lạch thường giữ màu đục lâu hơn sau mưa, nhưng không phải mọi rạn đều nằm cùng hướng dòng. Cậu nghe lời ấy như một hướng quan sát, không đưa nó thành kết luận về những điểm họ vừa khảo sát.
+
+Lessa đưa họ một giỏ nhỏ thức ăn đã chuẩn bị cho chuyến đi. Naro cất mái chèo, Robin cuộn dây phao. Toma cảm ơn, rồi cùng Sera kiểm tra bản đồ trước khi cất. Cậu chỉ giữ lại một dòng tổng kết cho buổi hôm nay: ba điểm đã được quay lại, hình dạng nhìn thấy không đồng nhất, và điều kiện nước khác nhau giữa các vị trí. Những mẫu ở bờ có thể so sánh trực quan trong cùng buổi, nhưng nguồn hạt vẫn chưa xác định.
+
+Cậu không cần mở sổ lần nữa khi xuồng đã buộc vào cọc. Cậu biết mình sẽ quay lại, nhưng không nhất thiết vào ngày kế tiếp. Lessa chỉ cho họ một đoạn lạch đang rút, Naro biết cách đưa xuồng qua, và Robin đã kiểm tra đường neo. Toma nhìn những người ở bến tiếp tục công việc thường ngày. Việc thu hoạch, sửa giỏ, tránh rễ và chờ đúng con nước không phải những kỹ thuật được tạo ra cho chuyến khảo sát của cậu. Chúng là cách người dân sống cùng vùng nước này.
+
+Trước khi cất bản đồ, Toma đặt bản vẽ ba điểm cạnh hải đồ cũ. Cậu không tô đậm bất kỳ dấu nào và không nối đường từ bờ trống, trầm tích hay bến phụ. Những điểm đã khảo sát sẽ được dùng lại cùng mốc; phần ngoài rạn chưa nhìn thấy vẫn để trống. Cậu gấp bản đồ, cất vào túi chống ẩm.
+
+Khi trời tối, tiếng chợ dần thưa. Naro kéo dây xuồng lên cao hơn để không cọ vào cọc khi nước đổi. Lessa mang giỏ đã rửa về nhà; phần cua còn lại được chia cho bữa ăn và một ít để dành. Toma ngồi ở bậc bến nhìn người cuối cùng đi qua, không mở sổ. Cậu nhớ cách Lessa bỏ lại con nhỏ, cách Naro chọn giờ, và cách Robin đưa dây phao ra ngoài cửa rạn. Những việc ấy không phải lời khuyên chung về an toàn. Chúng là quyết định cụ thể dựa trên nơi, thời điểm và điều kiện đang có.
+
+Cậu sẽ trở lại ba điểm rạn, nhưng không bắt buộc ngày mai. Cần một buổi có điều kiện đủ gần để so sánh, và một tuyến mà người dân vẫn có thể đi lại. Nếu nước đổi, cậu sẽ ghi điều kiện khác; nếu hình dạng rạn không đổi, đó cũng là kết quả của một lần quay lại. Cậu không muốn số lần khảo sát trở thành lý do để chạm vào nơi chưa cần chạm.
