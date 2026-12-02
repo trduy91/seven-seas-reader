@@ -448,6 +448,14 @@
           "chapter_number": "030",
           "reader_revision": "1.0",
           "source_revision": "v0.4"
+        },
+        {
+          "num": "031",
+          "title": "Quyển II — Chương 7: Lối Nước Khi Rạn Lộ",
+          "file": "./chapters/sycamore-field-chronicles/chapter-031-loi-nuoc-khi-ran-lo.md",
+          "chapter_number": "031",
+          "reader_revision": "1.0",
+          "source_revision": "v0.1"
         }
       ]
     },
